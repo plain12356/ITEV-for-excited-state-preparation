@@ -1,0 +1,1 @@
+{"variant": "adapt_lag5", "L": 12, "W": 8, "seed": 4, "converged": true, "steps": 40, "layers": 18, "var": 8.382060449346509e-07, "F": 0.9999996916734144, "k": 467, "dE": 1.1813458674161427e-07, "circuits": 422810.0, "ledger": {"energies": 2604.0, "force": 48484.0, "metric": 346448.0, "trials": 3658.0, "probe": 21616.0}, "s": 1, "b": 4032, "wall": 0.5075709819793701}
