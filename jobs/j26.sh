@@ -1,0 +1,3 @@
+#!/bin/bash
+export ROOT="$(cd "$(dirname "$0")/.." && pwd)"; mkdir -p "$ROOT/results/_parts"
+cd "$ROOT" && export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 && python3 experiments/shot_noise.py --boost 1 --cases 8:1 --shots 1e8 --methods SI --out _parts/sn_8_1_SI_1e8_1.json > results/_parts/sn_8_1_SI_1e8_1.log 2>&1

@@ -1,0 +1,3 @@
+#!/bin/bash
+export ROOT="$(cd "$(dirname "$0")/.." && pwd)"; mkdir -p "$ROOT/results/_parts"
+cd "$ROOT" && export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 && SIDVITE_JSON=results/_parts/vqdd_10_0.json python3 -c "import sys; sys.path.insert(0,'experiments'); import vqd_deep as m; m.main(cases=((10.0,0),))" > results/_parts/vqdd_10_0.log 2>&1
