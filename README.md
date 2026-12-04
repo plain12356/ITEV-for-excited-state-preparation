@@ -78,7 +78,6 @@ Run times are for one core unless noted.
 
 | script | what it does | output |
 |---|---|---|
-| `validate_paper.py` | reproduces the TFIM and mixed-field numbers of the original dynamic-VITE paper (validates the implementation) | `results/validation.json` |
 | `theory_checks.py` | numerical checks of the theoretical statements (residual identities, monotone descent, ...) | `results/theory_checks.json` |
 | `conditioning.py` | exact condition numbers of the SI and folded flows, L = 8 to 14 | `results/conditioning.json` |
 | `excited_benchmark.py` | main benchmark: L = 12 disordered Heisenberg chain, SI / FOLD / HYB, W sweep | `results/excited/` |
@@ -147,6 +146,6 @@ Edit `-P 8` in the `run_*.sh` scripts to match your number of cores.
   descending.
 - `growth guard` (`guard=0.01`, default in the excited-state experiments): appending stops for the
   current step once a new layer lowers rho by less than 1%. With `guard=None` the code is exactly
-  Algorithm 1 of the original paper, which is what `validate_paper.py` uses.
+  Algorithm 1 of the original paper.
 - Step rejection: if all 8 backtracking trials fail, the step is rejected, the next schedule layer is
   appended at the next step, and the run stops as stalled once the schedule is exhausted.
